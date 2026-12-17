@@ -39,8 +39,21 @@ img{max-width:100%;display:block}
 .globe:after{inset:0 85px}
 .globe-latitude{position:absolute;inset:70px -20px;border-block:1px solid rgba(206,245,228,.25);border-radius:50%}
 .globe-longitude{position:absolute;inset:0 35px;border-inline:1px solid rgba(206,245,228,.2);border-radius:50%}
-.globe-map{font-family:"Malvinas Sans",Arial,sans-serif;color:rgba(238,255,247,.88);font-size:36px;letter-spacing:.12em;z-index:1}
-.orbit{position:absolute;border:1px solid rgba(101,197,165,.22);border-radius:50%;transform:rotate(-22deg)}
+.globe-map {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.globe-map img {
+  width: 62%;
+  height: 62%;
+  object-fit: contain;
+  filter: drop-shadow(0 0 12px rgba(161, 226, 201, .35));
+}.orbit{position:absolute;border:1px solid rgba(101,197,165,.22);border-radius:50%;transform:rotate(-22deg)}
 .orbit-outer{width:390px;height:170px}.orbit-inner{width:330px;height:130px;transform:rotate(48deg)}
 .float-chip{position:absolute;background:rgba(10,37,51,.9);border:1px solid var(--line);border-radius:14px;padding:11px 15px;font-size:12px;font-weight:700;box-shadow:var(--shadow);color:var(--white)}
 .float-chip i{display:inline-block;width:7px;height:7px;background:var(--mint);border-radius:50%;margin-right:8px}
